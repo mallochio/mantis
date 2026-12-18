@@ -3,7 +3,7 @@
 
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v5.0.0
+    rev: v6.0.0
     hooks:
       - id: trailing-whitespace
       - id: end-of-file-fixer
@@ -22,14 +22,14 @@ repos:
 
   # Ruff for fast linting and auto-fixes
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.8.6
+    rev: v0.17.7
     hooks:
       - id: ruff
         args: [--fix, --exit-non-zero-on-fix]
 
   # Cognitive complexity complements Ruff's cyclomatic complexity check.
   - repo: https://github.com/rohaquinlop/complexipy-pre-commit
-    rev: v7.0.1
+    rev: v9.0.0
     hooks:
       - id: complexipy
         pass_filenames: false
@@ -39,7 +39,7 @@ repos:
 
   # Shared lint policy hooks (mallochio/lint-policy), pinned at v0.2.0.
   - repo: https://github.com/mallochio/lint-policy
-    rev: v0.4.1
+    rev: v0.4.4
     hooks:
       - id: no-comments
       - id: require-docstrings
