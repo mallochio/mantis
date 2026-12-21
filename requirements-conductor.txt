@@ -2,7 +2,7 @@
 # Conductor GRPO retraining environment (isolated from the main stack).
 # Source of truth: [project.optional-dependencies].train in pyproject.toml.
 # transformers<5 keeps trl GRPO optional imports stable.
-accelerate>=0.30
+accelerate>=1.15.0
 bitsandbytes>=0.43
 boto3>=1.28
 cma>=4.0
